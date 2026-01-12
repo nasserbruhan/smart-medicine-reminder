@@ -1,0 +1,7 @@
+{
+  "name": "PillPulse AI",
+  "description": "Smart medication tracker that uses AI vision to identify meds, schedule reminders, and ensure you never miss a dose.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
